@@ -1,0 +1,20 @@
+{
+  "item.sf_healingupgrade.healing_upgrade": "Healing Upgrade",
+  "item.sf_healingupgrade.healing_upgrade.tooltip": "Heals your Pokémon party from the backpack, like a Healing Machine",
+  "gui.sf_healingupgrade.upgrades.healing": "Healing",
+  "gui.sf_healingupgrade.upgrades.healing.tooltip": "Healing Upgrade",
+  "gui.sf_healingupgrade.button.heal": "Heal party",
+  "gui.sf_healingupgrade.button.heal.tooltip": "Heals every Pokémon in your party",
+  "gui.sf_healingupgrade.button.cooldown": "Wait %s",
+  "gui.sf_healingupgrade.button.cooldown.tooltip": "Time left until you can heal again",
+  "sf_healingupgrade.message.healed": "Your Pokémon party has been healed.",
+  "sf_healingupgrade.message.not_owner": "You can only heal from a backpack you are carrying.",
+  "sf_healingupgrade.message.in_battle": "You can't heal your party during a battle.",
+  "sf_healingupgrade.message.machine_in_use": "You are already healing at a Healing Machine.",
+  "sf_healingupgrade.message.no_pokemon": "You have no Pokémon in your party.",
+  "sf_healingupgrade.message.already_healed": "Your party is already fully healed.",
+  "sf_healingupgrade.message.cooldown": "Wait %s before healing again.",
+  "sf_healingupgrade.message.missing_cost": "You need %s x %s in the backpack to heal.",
+  "sf_healingupgrade.message.bad_config": "The Healing Upgrade is misconfigured. Please tell an admin.",
+  "sf_healingupgrade.command.reloaded": "Cobblemon Healing Upgrade config reloaded."
+}

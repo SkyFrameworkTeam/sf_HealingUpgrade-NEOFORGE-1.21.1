@@ -1,0 +1,20 @@
+{
+  "item.sf_healingupgrade.healing_upgrade": "Mejora de curación",
+  "item.sf_healingupgrade.healing_upgrade.tooltip": "Cura tu equipo Pokémon desde la mochila, como una máquina de curación",
+  "gui.sf_healingupgrade.upgrades.healing": "Curación",
+  "gui.sf_healingupgrade.upgrades.healing.tooltip": "Mejora de curación",
+  "gui.sf_healingupgrade.button.heal": "Curar equipo",
+  "gui.sf_healingupgrade.button.heal.tooltip": "Cura a todos los Pokémon de tu equipo",
+  "gui.sf_healingupgrade.button.cooldown": "Espera %s",
+  "gui.sf_healingupgrade.button.cooldown.tooltip": "Tiempo restante hasta poder volver a curar",
+  "sf_healingupgrade.message.healed": "Tu equipo Pokémon ha sido curado.",
+  "sf_healingupgrade.message.not_owner": "Solo puedes curar desde una mochila que lleves tú.",
+  "sf_healingupgrade.message.in_battle": "No puedes curar a tu equipo durante un combate.",
+  "sf_healingupgrade.message.machine_in_use": "Ya te estás curando en una máquina de curación.",
+  "sf_healingupgrade.message.no_pokemon": "No tienes Pokémon en tu equipo.",
+  "sf_healingupgrade.message.already_healed": "Tu equipo ya está completamente curado.",
+  "sf_healingupgrade.message.cooldown": "Espera %s antes de volver a curar.",
+  "sf_healingupgrade.message.missing_cost": "Necesitas %s x %s en la mochila para curar.",
+  "sf_healingupgrade.message.bad_config": "La mejora de curación está mal configurada. Avisa a un administrador.",
+  "sf_healingupgrade.command.reloaded": "Configuración de Cobblemon Healing Upgrade recargada."
+}
