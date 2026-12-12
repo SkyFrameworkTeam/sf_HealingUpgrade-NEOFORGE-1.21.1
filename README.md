@@ -144,3 +144,10 @@ Falta probar en una partida real: la pestaña, el botón, la cuenta atrás y la 
 ## Licencia
 
 [GPL-3.0](LICENSE). Este mod extiende Sophisticated Backpacks y Sophisticated Core (GPL-3.0). Cobblemon es MPL-2.0.
+
+## Links
+
+- Issues and suggestions: https://github.com/SkyFrameworkTeam/SkyFrameworkMods-Issues/issues
+- Discord: TODO(Javi): add the SkyFramework Discord invite.
+- How this mod was made (AI assistance): [AI_DISCLOSURE.md](AI_DISCLOSURE.md)
+- Design notes: [DESIGN.md](DESIGN.md)
