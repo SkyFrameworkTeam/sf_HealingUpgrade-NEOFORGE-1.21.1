@@ -4,9 +4,15 @@ This file only contains what is recorded in the code and in my project notes. Se
 
 ## Why this mod exists (the problem it solves on my server)
 
-TODO(Javi): explain what was missing on your server and why you wanted it.
+Same design as [sf_HealingUpgrade-FABRIC-1.21.1](https://github.com/SkyFrameworkTeam/sf_HealingUpgrade-FABRIC-1.21.1).
+
+I made this mod to cover healing the player's Pokémon party from a Sophisticated Backpacks upgrade, like Cobblemon's healing machine.
 
 ## Key design decisions
+
+I decided everything. Claude only wrote and reviewed the code following my instructions to carry out the whole process. Everything has been reviewed and supervised by me, in every mod I create.
+
+Technical details recorded in the project notes:
 
 - Sophisticated Backpacks upgrade that heals your Cobblemon party from the backpack.
 - Recipe is configurable: a custom `config_shaped` serializer returns a vanilla ShapedRecipe built from the config and is re-read on `/reload`.
@@ -15,9 +21,13 @@ TODO(Javi): explain what was missing on your server and why you wanted it.
 - License GPL-3.0 because it builds on Sophisticated Backpacks (GPL).
 - No Forge 1.21.1 version: neither Cobblemon nor Sophisticated Backpacks exist for Forge 1.21.1.
 
+## Problems found while using it
+
+The upgrade could not be put into the backpack; it was fixed by adding it to the `#sophisticatedbackpacks:upgrade` tag.
+
 ## Permissions
 
-No commands. TODO(Javi): describe any other permission rules (owner checks, claims, config).
+No commands.
 
 ## Naming and versioning
 
